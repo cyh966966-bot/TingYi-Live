@@ -1,0 +1,11 @@
+assets/
+*.exe
+*.dll
+*.zip
+*.pdb
+*.onnx
+user.dat
+options.json
+.vs/
+bin/
+obj/
